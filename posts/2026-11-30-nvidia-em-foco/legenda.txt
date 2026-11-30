@@ -1,0 +1,14 @@
+O chip de IA não serve só para a IA "pensar". Ele também acelera os dados da empresa. 📊⚙️
+
+NVIDIA EM FOCO desta segunda: o que a NVIDIA publicou de 23 a 25 de novembro e o que muda para um negócio comum. Conferimos tudo hoje nas fontes oficiais.
+
+▸ Para entender: relatórios, painéis e assistentes de IA dependem de consultas, perguntas feitas à base de dados (quase sempre na linguagem SQL), como "quanto vendi por região?". Com bases enormes, a consulta demora e tudo espera. A placa de IA (GPU) também pode executar essa busca.
+▸ Dados mais rápidos: em 23/nov, a NVIDIA e a DuckLabs lançaram o Sirius, de código aberto, como extensão oficial do DuckDB, um programa de análise de dados. No teste da NVIDIA, com duas GPUs na nuvem, as consultas ficaram de 3,25 a 5,5 vezes mais rápidas que só com processador; numa base de 10 TB, de cerca de 40 para 12 minutos, com custo de máquina cerca de 79% menor.
+▸ Vídeo no PC: em 24/nov, a NVIDIA mostrou como rodar o Cosmos 3 Nano, modelo aberto que gera vídeo para treinar robôs, numa placa de vídeo com 12 GB. Um vídeo de cerca de 8 segundos em 720p levou 44 minutos numa RTX 5070 e 17 numa RTX 5090. Funciona, mas não é para uso interativo.
+▸ Ler o número: em 25/nov, uma otimização com números de 4 bits nas placas RTX Blackwell deixou uma peça do modelo até 1,64 vez mais rápida. No trabalho completo, o ganho medido pela empresa Reactor foi de 1,1% a 15,3%.
+
+O recado para quem empreende: relatório lento pode ser tamanho de base, não falta de sistema novo; vídeo com IA no PC serve para teste, a nuvem ainda vence em volume; e todo "até 5x mais rápido" merece a pergunta: em qual teste e qual o ganho no trabalho completo?
+
+Qual relatório da sua empresa mais demora para ficar pronto? Conta aqui 👇
+
+#InteligenciaArtificial #IA #NVIDIA #GPU #AnaliseDeDados #PME #Interas

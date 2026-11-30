@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Para entender</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'IBM Plex Sans',sans-serif;color:#16181D;background:#F4F1EA}
+</style>
+</helmet>
+<div style="width: 1080px; height: 1350px; box-sizing: border-box; padding: 88px 88px 72px; display: flex; flex-direction: column; gap: 22px; background: #F4F1EA; color: #16181D; font-family: 'IBM Plex Sans', sans-serif">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 24px; letter-spacing: 0.08em; color: #B4501A">PARA ENTENDER</div>
+<h2 style="margin: 0; font-family: 'Fraunces', serif; font-weight: 700; line-height: 1.05; letter-spacing: -0.02em; font-size: 56px">Antes da IA responder, alguém precisa ir buscar os dados.</h2>
+<div style="font-size: 27px; line-height: 1.4; color: #4A4740">Relatórios, painéis e assistentes de IA que olham o sistema da empresa trabalham em cima de <b style="color: #16181D">consultas</b>: perguntas feitas à base de dados, quase sempre numa linguagem chamada <b style="color: #16181D">SQL</b>. Com bases cada vez maiores, a consulta demora e tudo o que depende dela fica esperando.</div>
+<div style="flex-grow: 1; display: flex; flex-direction: column; justify-content: center"><svg viewBox="0 0 904 400" role="img" aria-label="Esquema ilustrativo: uma pergunta de negócio vira uma consulta, que percorre a base de dados com milhões de linhas; a resposta alimenta o relatório, o painel ou o assistente de IA. O chip que executa a consulta define quanto tempo isso leva." style="display: block; width: 100%; height: auto">
+<rect x="0" y="0" width="270" height="150" rx="18" fill="#FFFFFF" stroke="#D9D4C8" stroke-width="3"></rect>
+<text x="135" y="40" text-anchor="middle" font-family="IBM Plex Mono" font-weight="500" font-size="20" fill="#B4501A">A PERGUNTA</text>
+<text x="135" y="82" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="25" fill="#16181D">“Quanto vendi</text>
+<text x="135" y="114" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="25" fill="#16181D">por região?”</text>
+<line x1="276" y1="75" x2="306" y2="75" stroke="#B4501A" stroke-width="5"></line><polygon points="304,63 320,75 304,87" fill="#B4501A"></polygon>
+<rect x="320" y="0" width="264" height="150" rx="18" fill="#16181D"></rect>
+<text x="452" y="40" text-anchor="middle" font-family="IBM Plex Mono" font-weight="500" font-size="20" fill="#E8894F">A BASE DE DADOS</text>
+<rect x="350" y="60" width="204" height="14" rx="4" fill="#3A3E47"></rect>
+<rect x="350" y="82" width="204" height="14" rx="4" fill="#3A3E47"></rect>
+<rect x="350" y="104" width="204" height="14" rx="4" fill="#3A3E47"></rect>
+<text x="452" y="140" text-anchor="middle" font-family="IBM Plex Sans" font-size="19" fill="#F4F1EA">milhões de linhas</text>
+<line x1="590" y1="75" x2="620" y2="75" stroke="#B4501A" stroke-width="5"></line><polygon points="618,63 634,75 618,87" fill="#B4501A"></polygon>
+<rect x="634" y="0" width="270" height="150" rx="18" fill="#FFFFFF" stroke="#D9D4C8" stroke-width="3"></rect>
+<text x="769" y="40" text-anchor="middle" font-family="IBM Plex Mono" font-weight="500" font-size="20" fill="#B4501A">A RESPOSTA</text>
+<text x="769" y="82" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="24" fill="#16181D">relatório, painel</text>
+<text x="769" y="114" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="24" fill="#16181D">ou assistente de IA</text>
+<line x1="452" y1="156" x2="452" y2="196" stroke="#B4501A" stroke-width="5" stroke-dasharray="8 6"></line>
+<rect x="152" y="210" width="600" height="80" rx="18" fill="#E8894F"></rect>
+<text x="452" y="246" text-anchor="middle" font-family="Fraunces" font-weight="700" font-size="28" fill="#16181D">quem executa a consulta?</text>
+<text x="452" y="276" text-anchor="middle" font-family="IBM Plex Sans" font-size="22" fill="#16181D">o processador (CPU) ou a placa de IA (GPU)</text>
+<text x="452" y="340" text-anchor="middle" font-family="IBM Plex Sans" font-size="23" fill="#4A4740">Quanto maior a base, mais esse “quem” pesa no tempo de espera.</text>
+</svg></div>
+<div style="padding: 28px 36px; background: #16181D; color: #F4F1EA; border-radius: 24px; display: flex; flex-direction: column; gap: 10px">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 22px; color: #E8894F">POR QUE IMPORTA PARA O SEU NEGÓCIO</div>
+<div style="font-size: 28px; line-height: 1.38">O chip da NVIDIA não serve só para “pensar” a resposta da IA. Ele também pode buscar e somar os dados que a IA e os relatórios usam.</div>
+</div>
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 20px; line-height: 1.4; color: #6B675F">Fonte: NVIDIA Technical Blog, “Get Started with GPU-Accelerated DuckDB Analytics Using the Sirius Core Extension” (23/nov/2026), consultado em 30/nov/2026. Esquema ilustrativo.</div>
+<div style="display: flex; justify-content: space-between; align-items: center; font-size: 26px; color: #6B675F; border-top: 1px solid #D9D4C8; padding-top: 28px">
+<img src="logo-azul" alt="Interas — Gestão em Tecnologia, 27 anos" style="height: 64px; width: auto; display: block;">
+<span style="font-family: 'IBM Plex Mono', monospace">2/6</span>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1080,"height":1350}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

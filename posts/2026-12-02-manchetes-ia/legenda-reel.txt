@@ -1,0 +1,18 @@
+A IA achou uma brecha no cadeado digital do futuro. Calma: ele segue fechado. 🔐🤖
+
+Em 80 segundos, as manchetes de IA e os robôs humanoides da semana, explicados para quem toca um negócio. Descobrimos os assuntos nos podcasts e conferimos tudo hoje nas fontes oficiais.
+
+▸ Para entender: criptografia é o cadeado digital. A mensagem é embaralhada com uma chave, e só quem tem a chave consegue ler. É o que protege site, banco e e-mail. Um computador quântico poderoso poderia abrir os cadeados de hoje; por isso existe a criptografia pós-quântica, feita para resistir a ele. O NIST, órgão de padrões dos EUA, recomenda que as organizações comecem a transição agora (fonte: NIST, "What Is Post-Quantum Cryptography?").
+▸ Segurança: em 30/nov, o CIRG, grupo de 21 criptógrafos, publicou a avaliação inicial de artigos da Anthropic em que uma IA encontrou um ataque teórico contra problemas usados nos padrões pós-quânticos ML-KEM e ML-DSA. Conclusão: os padrões seguem seguros, o ataque exige um computador quântico de grande escala e custaria muito mais que os ataques já conhecidos. A recomendação é continuar a troca para a criptografia pós-quântica. Fonte: CIRG, declaração nº 1 (30/nov).
+▸ Privacidade: em 30/nov, o Google anunciou uma nova opção no histórico de Serviços de Pesquisa: dá para manter o histórico ligado e tirar as atividades futuras na Pesquisa, no Maps e no Shopping do treino da IA generativa. A liberação é global, nos próximos meses. Fonte: Google.
+▸ Vídeo: em 24/nov, a Sand AI lançou o MAGI-2, modelo que cria vídeo já com áudio (fala com boca sincronizada, efeitos e música), até 30 segundos em 1080p. A empresa promete abrir o código, ainda sem data. Fonte: Sand AI.
+▸ Humanoides, treino: em 26/nov, a Volvo Cars contou que robôs AEON, da Hexagon Robotics, estão sendo treinados na fábrica de Ghent, na Bélgica. A primeira tarefa é encaixar peças com precisão. O teste na fábrica está previsto para o 1º semestre de 2027 e o uso em produção real a partir de meados de 2027 (meta). Fonte: Volvo Cars.
+▸ Humanoides, teste: em 30/nov, a PIA Automation anunciou uma prova de conceito com a Siemens em Amberg, na Alemanha: um humanoide leva caixas de peças até a máquina de alimentação, com seis minutos reservados para cada ciclo. A meta é deixar a aplicação pronta para uso pleno no 1º semestre de 2027. Fonte: PIA Automation.
+
+O recado para quem empreende: pergunte ao seu fornecedor de TI e de sistemas se há plano para a criptografia pós-quântica; revise o que as contas da empresa usam para treinar IA; e, em robô, separe treino, teste e trabalho real.
+
+Podcasts onde os assuntos apareceram: AI Revolution em Português (1 e 2/dez) e Café com Tokens (2/dez), criptografia; Daily A.I. (2/dez), Google; Papo de IA, Resenha de IA (28/nov), MAGI-2.
+
+Você sabe onde a sua empresa usa criptografia? Conta aqui 👇
+
+#InteligenciaArtificial #IA #Humanoides #Criptografia #Privacidade #PME #Interas

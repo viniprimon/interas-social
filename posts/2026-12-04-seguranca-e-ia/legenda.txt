@@ -1,16 +1,15 @@
-Todo plugin traz uma função nova e abre uma porta. Nesta semana, um plugin de WordPress muito usado virou alvo, e o Copilot da Microsoft ganhou plugins para o Google. 🔌🔐
+Todo plugin traz uma função nova e abre uma porta. Nesta semana, um plugin de WordPress virou alvo, e o Copilot da Microsoft ganhou plugins para o Google. 🔌🔐
 
-SEGURANÇA E IA NA PRÁTICA desta sexta, com tudo conferido hoje nas fontes oficiais.
+SEGURANÇA E IA NA PRÁTICA, conferido hoje nas fontes oficiais.
 
-▸ Para entender: plugin é uma peça de software que se encaixa num sistema para dar a ele uma função nova. No WordPress, são "pacotes de código que ampliam" o que o site faz. No Copilot, os plugins ligam a IA a serviços de fora para ela ler e agir nos dados. O plugin roda dentro do sistema: traz a função e também um acesso. Se tiver falha, vira porta de entrada.
-▸ Alerta da semana: o WP Rocket, plugin que deixa sites WordPress mais rápidos guardando cópias prontas das páginas (o cache), tinha uma falha que deixa um atacante rodar código no site sem login (CVE-2026-125812, nota 9,8 de 10). Estão expostas as versões 3.15 a 3.24.1 com "LazyLoad for CSS background images" ou "Self-host Google Fonts" ligados (as duas vêm desligadas de fábrica). A correção saiu em 19/nov, na 3.24.2, e os primeiros ataques automáticos foram registrados em 25/nov. Fontes: WP Rocket, aviso de segurança (atualizado em 27/nov) e changelog; Patchstack (27/nov).
-▸ O que fazer: atualizar para a 3.24.2 ou mais nova. Sem dar para atualizar hoje, desligar as duas opções em WP Rocket > Page Optimization > Image & Media. A atualização não apaga arquivos já plantados: peça à hospedagem ou à agência uma busca por arquivos .php estranhos na pasta wp-content.
-▸ Controle da semana: a lista de plugins do site, com a função, quem cuida, como atualiza e se ainda é usado. O WordPress orienta manter os plugins atualizados, ter backup recente antes de atualizar e, para o que não é usado, desativar e depois excluir. Fonte: WordPress.org, "Manage Plugins".
-▸ IA na prática: desde 1º/dez, a Microsoft vende o Microsoft 365 Copilot Business sem exigir a assinatura do Microsoft 365, com plugins para Google Drive, Planilhas, Tarefas, Agenda e Contatos. Na página de preços dos EUA, US$ 18 por pessoa/mês no plano anual (promocional; era US$ 21). Preço em reais e venda no Brasil não estavam confirmados na fonte oficial hoje. Fontes: Microsoft Tech Community (1º/dez) e página de preços do Copilot para empresas.
-▸ O caso: montar na segunda a lista de retornos da semana cruzando a agenda, a planilha de pedidos e os contatos. A IA cruza, monta a lista e rascunha as mensagens; conferir números, decidir e falar com o cliente continua com a equipe. Os plugins de parceiros precisam ser liberados pelo administrador de TI, e o trabalho entregue à IA pode ter cobrança por uso. Fonte: Microsoft Learn, plugins do Copilot Cowork (25/nov).
-▸ Para começar: confira a oferta no Brasil, teste com uma pessoa e uma cópia da planilha, e meça uma semana com e sem IA.
+▸ Para entender: plugin é uma peça de software que se encaixa num sistema e dá a ele uma função nova. Ele roda dentro do sistema: traz a função e também um acesso. Se tiver falha, vira porta de entrada.
+▸ Alerta: o WP Rocket, plugin que deixa sites WordPress mais rápidos, tinha uma falha que permite rodar código no site sem login (CVE-2026-125812, nota 9,8 de 10). Expostas: versões 3.15 a 3.24.1 com "LazyLoad for CSS background images" ou "Self-host Google Fonts" ligados. Correção em 19/nov (3.24.2); ataques desde 25/nov. Fontes: WP Rocket (27/nov) e Patchstack.
+▸ O que fazer: atualizar para a 3.24.2 ou mais nova; sem isso, desligar as duas opções. A atualização não apaga arquivos já plantados: peça à hospedagem uma busca por .php estranhos em wp-content.
+▸ Controle da semana: a lista de plugins do site, com função, dono e atualização. O que não é usado: desative e exclua. Fonte: WordPress.org.
+▸ IA na prática: desde 1º/dez, a Microsoft vende o Copilot para empresas sem exigir o Microsoft 365, com plugins para Google Drive, Planilhas, Tarefas, Agenda e Contatos. Nos EUA, US$ 18 por pessoa/mês no plano anual (promoção; era US$ 21). Brasil ainda não confirmado na fonte oficial. Fonte: Microsoft (1º/dez).
+▸ O caso: a lista de retornos da semana, cruzando agenda, planilha de pedidos e contatos. A IA cruza e rascunha; conferir, decidir e falar com o cliente continua com a equipe. O administrador de TI libera cada plugin, e o trabalho entregue à IA pode ter cobrança por uso.
 
-O recado para quem empreende: pergunte hoje se o site usa WP Rocket, faça a lista de plugins com dono e atualização, e decida quais dados a IA pode ver antes de conectá-la a qualquer sistema.
+O recado: pergunte hoje se o site usa WP Rocket, faça a lista de plugins e decida quais dados a IA pode ver antes de conectá-la.
 
 Você sabe quantos plugins tem o site da sua empresa? Conta aqui 👇
 

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Para entender</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'IBM Plex Sans',sans-serif;color:#16181D;background:#F4F1EA}
+</style>
+</helmet>
+<div style="width: 1080px; height: 1350px; box-sizing: border-box; padding: 88px 88px 72px; display: flex; flex-direction: column; gap: 22px; background: #F4F1EA; color: #16181D; font-family: 'IBM Plex Sans', sans-serif">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 24px; letter-spacing: 0.08em; color: #B4501A">PARA ENTENDER</div>
+<h2 style="margin: 0; font-family: 'Fraunces', serif; font-weight: 700; line-height: 1.05; letter-spacing: -0.02em; font-size: 56px">Toda resposta de IA passa por duas fases: ler e escrever.</h2>
+<div style="font-size: 27px; line-height: 1.4; color: #4A4740">Primeiro o modelo <b style="color: #16181D">lê o pedido inteiro</b> de uma só vez, e aí o que conta é a força de cálculo do chip. Depois ele <b style="color: #16181D">escreve a resposta em pedaços</b> (os tokens), um de cada vez, e cada pedaço depende do anterior. Nessa fase, o limite é a rapidez com que o chip busca dados na memória.</div>
+<div style="flex-grow: 1; display: flex; flex-direction: column; justify-content: center"><svg viewBox="0 0 904 430" role="img" aria-label="Esquema ilustrativo: fase 1, ler o pedido, em que o chip processa o pedido inteiro de uma vez; fase 2, escrever a resposta, em que os pedaços saem um depois do outro, e cada pedaço depende do anterior." style="display: block; width: 100%; height: auto">
+<rect x="0" y="0" width="420" height="300" rx="20" fill="#FFFFFF" stroke="#D9D4C8" stroke-width="3"></rect>
+<text x="210" y="44" text-anchor="middle" font-family="IBM Plex Mono" font-weight="500" font-size="21" fill="#B4501A">FASE 1 · LER O PEDIDO</text>
+<rect x="40" y="76" width="340" height="26" rx="6" fill="#16181D"></rect>
+<rect x="40" y="110" width="340" height="26" rx="6" fill="#16181D"></rect>
+<rect x="40" y="144" width="340" height="26" rx="6" fill="#16181D"></rect>
+<rect x="40" y="178" width="220" height="26" rx="6" fill="#16181D"></rect>
+<text x="210" y="244" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="24" fill="#16181D">o pedido inteiro, de uma vez</text>
+<text x="210" y="276" text-anchor="middle" font-family="IBM Plex Sans" font-size="21" fill="#4A4740">pesa a força de cálculo do chip</text>
+<line x1="428" y1="150" x2="462" y2="150" stroke="#B4501A" stroke-width="5"></line><polygon points="460,138 476,150 460,162" fill="#B4501A"></polygon>
+<rect x="484" y="0" width="420" height="300" rx="20" fill="#16181D"></rect>
+<text x="694" y="44" text-anchor="middle" font-family="IBM Plex Mono" font-weight="500" font-size="21" fill="#E8894F">FASE 2 · ESCREVER</text>
+<rect x="514" y="92" width="64" height="44" rx="8" fill="#E8894F"></rect>
+<rect x="594" y="92" width="64" height="44" rx="8" fill="#E8894F"></rect>
+<rect x="674" y="92" width="64" height="44" rx="8" fill="#E8894F"></rect>
+<rect x="754" y="92" width="64" height="44" rx="8" fill="#3A3E47"></rect>
+<rect x="834" y="92" width="40" height="44" rx="8" fill="#2A2E37"></rect>
+<text x="546" y="164" text-anchor="middle" font-family="IBM Plex Mono" font-size="18" fill="#C9C5BB">1</text>
+<text x="626" y="164" text-anchor="middle" font-family="IBM Plex Mono" font-size="18" fill="#C9C5BB">2</text>
+<text x="706" y="164" text-anchor="middle" font-family="IBM Plex Mono" font-size="18" fill="#C9C5BB">3</text>
+<text x="786" y="164" text-anchor="middle" font-family="IBM Plex Mono" font-size="18" fill="#C9C5BB">...</text>
+<text x="694" y="244" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="24" fill="#F4F1EA">um pedaço depois do outro</text>
+<text x="694" y="276" text-anchor="middle" font-family="IBM Plex Sans" font-size="21" fill="#C9C5BB">pesa a velocidade da memória</text>
+<text x="452" y="350" text-anchor="middle" font-family="IBM Plex Sans" font-size="24" fill="#4A4740">Resposta longa = mais pedaços em fila = mais espera.</text>
+<text x="452" y="392" text-anchor="middle" font-family="IBM Plex Sans" font-size="24" fill="#4A4740">Agente que dá dez passos repete as duas fases dez vezes.</text>
+</svg></div>
+<div style="padding: 28px 36px; background: #16181D; color: #F4F1EA; border-radius: 24px; display: flex; flex-direction: column; gap: 10px">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 22px; color: #E8894F">POR QUE IMPORTA PARA O SEU NEGÓCIO</div>
+<div style="font-size: 28px; line-height: 1.38">As duas fases pedem coisas diferentes do chip. Por isso a NVIDIA e parceiros começaram a separar cada fase em máquinas diferentes.</div>
+</div>
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 20px; line-height: 1.4; color: #6B675F">Fontes: NVIDIA Dynamo, documentação “Disaggregated Serving”; NVIDIA Technical Blog, “Introducing NVIDIA Dynamo” (18/mar/2025), consultados em 7/dez/2026. Esquema ilustrativo.</div>
+<div style="display: flex; justify-content: space-between; align-items: center; font-size: 26px; color: #6B675F; border-top: 1px solid #D9D4C8; padding-top: 28px">
+<img src="logo-azul" alt="Interas — Gestão em Tecnologia, 27 anos" style="height: 64px; width: auto; display: block;">
+<span style="font-family: 'IBM Plex Mono', monospace">2/6</span>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1080,"height":1350}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

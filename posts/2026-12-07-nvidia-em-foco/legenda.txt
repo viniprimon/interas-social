@@ -1,0 +1,14 @@
+A IA lê o seu pedido de uma vez, mas escreve a resposta aos pedaços. É aí que mora boa parte da espera. ⚙️🤖
+
+NVIDIA EM FOCO desta segunda: o que a NVIDIA anunciou em 1º de dezembro e o que muda para um negócio comum. Conferimos tudo hoje nas fontes oficiais.
+
+▸ Para entender: toda resposta de IA tem duas fases. Primeiro o modelo lê o pedido inteiro de uma vez, e conta a força de cálculo do chip. Depois escreve a resposta em pedaços (tokens), um depois do outro, e o limite passa a ser a rapidez da memória. Resposta longa é mais espera; agente que dá dez passos repete as duas fases dez vezes.
+▸ Ler e escrever: em 1º/dez, NVIDIA e Cerebras anunciaram uma parceria de vários anos. Os servidores GB300 NVL72 da NVIDIA leem o pedido, os sistemas CS-3 da Cerebras escrevem a resposta, e o software Dynamo coordena. A Cerebras espera oferecer a solução na Cerebras Cloud ainda em 2026, e as instalações em clientes já começaram.
+▸ Agentes vigiados: o Groq 3 LPX entrou em produção plena. CrowdStrike, Cisco, Cloudflare, Fortinet, Palo Alto Networks e TrendAI citam modelos de segurança de agentes até 20x mais rápidos (números da NVIDIA). E o servidor Vera RTX PRO, resfriado a ar, chega por Cisco, Dell, HPE e Lenovo a partir do 1º semestre de 2027.
+▸ Modelos e riscos: o Nemotron 3.5 Decision, modelo aberto compacto de 8 bilhões de parâmetros, está previsto para meados de dezembro, e o Nemotron 4 Super para o início de 2027. A NVIDIA também lançou o Model Risk Bench, testes de risco feitos com a Microsoft e outras empresas, a partir de uma lista comum: cibersegurança, proteção de dados, conteúdo, relação entre pessoas e IA, e viés.
+
+O recado para quem empreende: peça respostas mais curtas quando a IA demorar; pergunte ao seu fornecedor de segurança como ele vigia os agentes; e, antes de adotar um modelo, peça o resultado dos testes de risco.
+
+Qual tarefa você deixaria um agente de IA fazer primeiro na sua empresa? Conta aqui 👇
+
+#InteligenciaArtificial #IA #NVIDIA #AgentesDeIA #Ciberseguranca #PME #Interas

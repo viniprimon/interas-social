@@ -1,0 +1,18 @@
+Você fala português. O cliente ouve em inglês. 🎙️🌎🤖
+
+Manchetes de IA e robôs humanoides da semana, para quem toca um negócio. Assuntos dos podcasts, checados hoje nas fontes oficiais.
+
+▸ Para entender: na tradução de fala por IA, o sistema ouve, reconhece o idioma, traduz e fala a frase no idioma de quem escuta, segundos depois. No Google Meet, sai numa voz parecida com a de quem falou. Ao vivo, erra mais que a tradução de um texto. (Ajuda do Google Meet)
+▸ Reuniões (3/dez): a tradução de fala do Meet passou a usar o Gemini 4 Live Translate; a espera caiu de mais de 3 para menos de 2 segundos. Planos Business Standard e Plus, Enterprise e Google AI Pro e Ultra; liberação gradual desde 2/dez; português do Brasil incluído. (Google Workspace Updates)
+▸ Agente (3/dez): o Muse, agente pessoal de IA da Meta, chegou ao Brasil. É uma IA que executa tarefas, como comparar preços e comprar ingressos com parceiros. Em português, no app, em muse.ai e pelo WhatsApp, para maiores de 18. Grátis no uso comum, com planos pagos. Pede aprovação antes de comprar ou enviar e-mail. (Meta)
+▸ Programação (1º/dez): a AWS liberou o Amazon Ergo, IA de pesos abertos para escrever e corrigir código e automatizar tarefas. Dá para ajustar o modelo com dados próprios; a AWS diz que os pedidos não treinam modelos. (AWS)
+▸ Humanoides, treino (8/dez): na Argentina, um Unitree G1 é treinado para operar válvulas de gás com a TGN, por controle remoto. É teleoperação: uma pessoa pilota o robô. (AWS)
+▸ Humanoides, promessa (3/dez): contrato de 18 meses da Asylon com a Força Aérea dos EUA para levar o Digit a inspeções de aviões. Ainda é plano. (Agility Robotics)
+
+Para quem empreende: teste a tradução numa reunião sem risco; aprove cada compra feita por agente; e pergunte se o robô anda sozinho ou é pilotado.
+
+Podcasts: AI Frontier (3/dez), Papo de IA (4/dez), The AI Daily Brief (2/dez).
+
+Você venderia para fora com tradução por IA? Conta aqui 👇
+
+#InteligenciaArtificial #IA #Humanoides #GoogleMeet #AgentesDeIA #PME #Interas

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Para entender</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'IBM Plex Sans',sans-serif;color:#16181D;background:#F4F1EA}
+</style>
+</helmet>
+<div style="width: 1080px; height: 1350px; box-sizing: border-box; padding: 88px 88px 72px; display: flex; flex-direction: column; gap: 22px; background: #F4F1EA; color: #16181D; font-family: 'IBM Plex Sans', sans-serif">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 24px; letter-spacing: 0.08em; color: #B4501A">01 · PARA ENTENDER</div>
+<h2 style="margin: 0; font-family: 'Fraunces', serif; font-weight: 700; font-size: 76px; line-height: 1.05; letter-spacing: -0.02em">O que é um servidor web?</h2>
+<div style="font-size: 28px; line-height: 1.4; color: #4A4740">É o computador e o programa que <b style="color: #16181D">entregam as páginas</b> de um site ou sistema a quem pede pelo navegador. Em sistemas com dados (pedidos, portal do cliente), um <b style="color: #16181D">servidor de aplicação</b> monta cada página na hora, com dados do banco.</div>
+<div style="flex-grow: 1; display: flex; flex-direction: column; justify-content: center"><svg viewBox="0 0 904 470" role="img" aria-label="Esquema ilustrativo: o navegador pede uma página pela internet; o servidor web recebe o pedido, o servidor de aplicação busca os dados no banco e monta a página, que volta pronta ao navegador" style="display: block; width: 84%; height: auto; margin: 0 auto">
+<g font-family="IBM Plex Sans">
+<rect x="0" y="40" width="230" height="130" rx="22" fill="#FFFFFF" stroke="#16181D" stroke-width="4"></rect>
+<text x="115" y="98" text-anchor="middle" font-weight="600" font-size="28" fill="#16181D">Navegador</text>
+<text x="115" y="134" text-anchor="middle" font-size="21" fill="#4A4740">cliente, equipe</text>
+<path d="M230 85H330" stroke="#16181D" stroke-width="5"></path><path d="M318 73L334 85L318 97" fill="none" stroke="#16181D" stroke-width="5"></path>
+<text x="280" y="66" text-anchor="middle" font-size="20" fill="#B4501A">pedido</text>
+<path d="M334 135H234" stroke="#16181D" stroke-width="5"></path><path d="M246 123L230 135L246 147" fill="none" stroke="#16181D" stroke-width="5"></path>
+<text x="282" y="172" text-anchor="middle" font-size="20" fill="#B4501A">página</text>
+<rect x="334" y="0" width="570" height="470" rx="26" fill="#16181D"></rect>
+<text x="364" y="46" font-family="IBM Plex Mono" font-size="20" fill="#E8894F">SERVIDOR (o computador)</text>
+<rect x="364" y="66" width="510" height="110" rx="18" fill="#2A2E37"></rect>
+<text x="390" y="112" font-weight="600" font-size="27" fill="#F4F1EA">Servidor web</text>
+<text x="390" y="148" font-size="21" fill="#C9C5BB">recebe o pedido e entrega (no Windows: IIS)</text>
+<path d="M619 176V210" stroke="#E8894F" stroke-width="5"></path>
+<rect x="364" y="210" width="510" height="110" rx="18" fill="#E8894F"></rect>
+<text x="390" y="256" font-weight="600" font-size="27" fill="#16181D">Servidor de aplicação</text>
+<text x="390" y="292" font-size="21" fill="#16181D">monta a página na hora (ex.: ASP.NET)</text>
+<path d="M619 320V354" stroke="#E8894F" stroke-width="5"></path>
+<rect x="364" y="354" width="510" height="90" rx="18" fill="#2A2E37"></rect>
+<text x="390" y="408" font-weight="600" font-size="25" fill="#F4F1EA">Banco de dados: pedidos, clientes</text>
+</g>
+</svg></div>
+<div style="padding: 22px 30px; background: #16181D; border-radius: 24px; display: flex; flex-direction: column; gap: 6px"><div style="font-family: 'IBM Plex Mono', monospace; font-size: 21px; color: #E8894F">POR QUE IMPORTA</div><div style="font-size: 26px; line-height: 1.35; color: #F4F1EA">O servidor web fica de frente para a internet e responde a qualquer um que bata na porta. Uma falha nele pode deixar um estranho entrar sem senha, e lá dentro estão os dados da empresa.</div></div>
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 20px; line-height: 1.4; color: #6B675F">Fontes: MDN Web Docs (Mozilla), “What is a web server?” (atualizada em 5/nov/2026); Microsoft Learn, “Web Server (IIS) Overview”; consultados em 11/dez/2026. Esquema ilustrativo.</div>
+<div style="display: flex; justify-content: space-between; align-items: center; font-size: 26px; color: #6B675F; border-top: 1px solid #D9D4C8; padding-top: 28px">
+<img src="logo-azul" alt="Interas — Gestão em Tecnologia, 27 anos" style="height: 64px; width: auto; display: block">
+<span style="font-family: 'IBM Plex Mono', monospace">2/10</span>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1080,"height":1350}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

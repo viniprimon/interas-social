@@ -1,0 +1,16 @@
+Nesta semana, o alerta mora no servidor que entrega o site da empresa. E a ajuda de IA está na planilha de estoque. 🖥️📊
+
+SEGURANÇA E IA NA PRÁTICA, conferido hoje nas fontes oficiais.
+
+▸ Para entender: servidor web é o computador e o programa que entregam as páginas de um site ou sistema a quem pede pelo navegador. Em sistemas com dados, como portal do cliente ou pedidos, um servidor de aplicação monta cada página na hora. Ele fica de frente para a internet: uma falha nele pode deixar um estranho entrar sem senha. Fontes: MDN Web Docs e Microsoft Learn.
+▸ Alerta: duas falhas no servidor web da Microsoft (IIS) já estão sendo atacadas. Uma no ASP.NET do .NET Framework (CVE-2026-142748, nota 9,8 de 10) deixa rodar código no servidor sem login; a correção saiu em 8/dez e o NCSC, do Reino Unido, confirmou ataques em 9/dez. A outra, no IIS (CVE-2026-105519, nota 8,1), ganhou atualização extra do Windows em 10/dez. O ASP.NET Core não é afetado; o Windows Server 2012 e 2012 R2 ficaram sem correção. Fontes: NCSC (9/dez), CERT-EU (10/dez) e Microsoft (8 e 10/dez).
+▸ O que fazer: instalar as duas atualizações e reiniciar o servidor; se ele ficou aberto para a internet, procurar sinais de invasão e trocar a "chave da máquina" do ASP.NET e as senhas guardadas na configuração do site.
+▸ Controle da semana: uma janela fixa, combinada com a TI, para atualizar e reiniciar, com prazo curto quando a falha já está sendo atacada.
+▸ IA na prática: o canvas do Google Planilhas, que usa o Gemini para transformar uma aba da planilha num miniaplicativo, agora entende pedidos em português (anúncio de 7/dez, liberação gradual desde 2/dez). O caso: um painel de estoque com os itens abaixo do mínimo, botão para dar baixa e gráfico de saídas. O que muda no app muda na planilha. Está nos planos Business Standard e Plus, Enterprise Standard e Plus e Google AI Pro e Ultra. Fonte: Google Workspace Updates.
+▸ Quem faz o quê: a IA monta a tela; contar o estoque, definir o mínimo e decidir a compra continua com gente. Cuidado ao publicar o app por link: quem vê pode ter acesso aos dados por trás.
+
+O recado: pergunte hoje se a empresa tem site ou sistema no IIS e se as atualizações foram instaladas com reinício; combine uma janela fixa de manutenção; e teste o canvas numa cópia da planilha antes de usar no dia a dia.
+
+O estoque da sua empresa fica em planilha ou em sistema? Conta aqui 👇
+
+#InteligenciaArtificial #IA #Ciberseguranca #Microsoft #GooglePlanilhas #PME #Interas

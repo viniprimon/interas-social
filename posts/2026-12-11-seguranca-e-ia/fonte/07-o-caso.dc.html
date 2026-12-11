@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>O caso</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'IBM Plex Sans',sans-serif;color:#F4F1EA;background:#16181D}
+</style>
+</helmet>
+<div style="width: 1080px; height: 1350px; box-sizing: border-box; padding: 88px 88px 72px; display: flex; flex-direction: column; gap: 22px; background: #16181D; color: #F4F1EA; font-family: 'IBM Plex Sans', sans-serif">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 24px; letter-spacing: 0.08em; color: #E8894F">06 · IA NA PRÁTICA · O CASO</div>
+<h2 style="margin: 0; font-family: 'Fraunces', serif; font-weight: 700; font-size: 76px; line-height: 1.05; letter-spacing: -0.02em">O estoque da planilha numa tela só.</h2>
+<div style="font-size: 28px; line-height: 1.4; color: #C9C5BB">O pedido, em português: <b style="color: #F4F1EA">“Crie um painel de estoque que mostre os itens abaixo do mínimo, um botão para dar baixa e um gráfico das saídas da semana.”</b></div>
+<div style="flex-grow: 1; display: flex; flex-direction: column; justify-content: center"><svg viewBox="0 0 904 500" role="img" aria-label="Esquema ilustrativo: a planilha de estoque com produto, quantidade e estoque mínimo passa por um pedido ao Gemini e vira um painel com alerta de itens abaixo do mínimo, botão para dar baixa e gráfico de saídas" style="display: block; width: 88%; height: auto; margin: 0 auto">
+<g font-family="IBM Plex Sans">
+<rect x="0" y="40" width="330" height="420" rx="22" fill="#F4F1EA"></rect>
+<text x="24" y="84" font-family="IBM Plex Mono" font-size="20" fill="#B4501A">PLANILHA (uma aba)</text>
+<text x="24" y="130" font-weight="600" font-size="21" fill="#16181D">Produto</text><text x="170" y="130" font-weight="600" font-size="21" fill="#16181D">Qtd.</text><text x="240" y="130" font-weight="600" font-size="21" fill="#16181D">Mín.</text>
+<path d="M24 146H306" stroke="#16181D" stroke-width="2"></path>
+<text x="24" y="186" font-size="21" fill="#16181D">Caixa P</text><text x="170" y="186" font-size="21" fill="#16181D">120</text><text x="240" y="186" font-size="21" fill="#16181D">50</text>
+<text x="24" y="230" font-size="21" fill="#16181D">Fita</text><text x="170" y="230" font-size="21" fill="#B4501A">8</text><text x="240" y="230" font-size="21" fill="#16181D">20</text>
+<text x="24" y="274" font-size="21" fill="#16181D">Etiqueta</text><text x="170" y="274" font-size="21" fill="#16181D">400</text><text x="240" y="274" font-size="21" fill="#16181D">100</text>
+<text x="24" y="318" font-size="21" fill="#16181D">Caixa G</text><text x="170" y="318" font-size="21" fill="#B4501A">12</text><text x="240" y="318" font-size="21" fill="#16181D">30</text>
+<text x="24" y="362" font-size="21" fill="#9A968D">...</text>
+<path d="M340 250H420" stroke="#E8894F" stroke-width="6"></path><path d="M408 236L426 250L408 264" fill="none" stroke="#E8894F" stroke-width="6"></path>
+<text x="380" y="222" text-anchor="middle" font-family="IBM Plex Mono" font-size="19" fill="#E8894F">Gemini</text>
+<rect x="436" y="40" width="468" height="420" rx="22" fill="#2A2E37" stroke="#E8894F" stroke-width="3"></rect>
+<text x="460" y="84" font-family="IBM Plex Mono" font-size="20" fill="#E8894F">MINIAPP DE ESTOQUE</text>
+<rect x="460" y="104" width="420" height="84" rx="14" fill="#E8894F"></rect>
+<text x="482" y="140" font-weight="600" font-size="23" fill="#16181D">2 itens abaixo do mínimo</text>
+<text x="482" y="172" font-size="20" fill="#16181D">Fita · Caixa G</text>
+<rect x="460" y="204" width="200" height="64" rx="32" fill="#F4F1EA"></rect>
+<text x="560" y="244" text-anchor="middle" font-weight="600" font-size="21" fill="#16181D">Dar baixa</text>
+<rect x="680" y="204" width="200" height="64" rx="32" fill="none" stroke="#F4F1EA" stroke-width="3"></rect>
+<text x="780" y="244" text-anchor="middle" font-weight="600" font-size="21" fill="#F4F1EA">Entrada</text>
+<text x="460" y="310" font-size="20" fill="#C9C5BB">Saídas da semana</text>
+<rect x="470" y="380" width="44" height="56" fill="#6FA3E8"></rect><rect x="536" y="346" width="44" height="90" fill="#6FA3E8"></rect><rect x="602" y="362" width="44" height="74" fill="#6FA3E8"></rect><rect x="668" y="330" width="44" height="106" fill="#6FA3E8"></rect><rect x="734" y="372" width="44" height="64" fill="#6FA3E8"></rect><rect x="800" y="356" width="44" height="80" fill="#6FA3E8"></rect>
+</g>
+</svg></div>
+<div style="padding: 22px 30px; background: #2A2E37; border-radius: 24px; display: flex; flex-direction: column; gap: 6px"><div style="font-family: 'IBM Plex Mono', monospace; font-size: 21px; color: #E8894F">POR QUE AJUDA</div><div style="font-size: 26px; line-height: 1.35; color: #DAD6CC">O painel mostra o que falta, sem procurar linha por linha. E, segundo o Google, a baixa feita no app já atualiza a planilha.</div></div>
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 20px; line-height: 1.4; color: #9A968D">Fontes: Google Workspace Updates, anúncio do canvas (13/ago/2026) e 28 novos idiomas (7/dez/2026); consultados em 11/dez/2026. Esquema ilustrativo, dados fictícios.</div>
+<div style="display: flex; justify-content: space-between; align-items: center; font-size: 26px; color: #9A968D; border-top: 1px solid #3A3E47; padding-top: 28px">
+<img src="logo-claro" alt="Interas — Gestão em Tecnologia, 27 anos" style="height: 64px; width: auto; display: block; opacity: 0.92">
+<span style="font-family: 'IBM Plex Mono', monospace">7/10</span>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1080,"height":1350}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

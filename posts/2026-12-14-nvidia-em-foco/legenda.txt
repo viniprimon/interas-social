@@ -1,0 +1,14 @@
+Uma IA atendendo dezenas de clientes ao mesmo tempo: o que ganha e o que se perde quando a fila cresce? 🤖🛒
+
+NVIDIA EM FOCO desta segunda: o que a NVIDIA mostrou de 8 a 11 de dezembro e o que muda para um negócio comum. Conferimos tudo hoje nas fontes oficiais.
+
+▸ Para entender: o chip de IA junta várias conversas no mesmo trabalho. Mais conversas juntas aumentam a vazão (respostas por segundo, somando todos), mas cada cliente espera um pouco mais. No teste da NVIDIA, passar de 16 para 64 conversas levou de 3,6 para 5,4 respostas por segundo, e a espera pela primeira palavra de 0,3 para 0,6 segundo.
+▸ Assistente de loja: em 11/dez, a NVIDIA publicou um modelo de referência aberto de assistente de compras com o Nemotron 3.5 Super VL. Com o cache, que guarda o trecho do pedido já lido, cerca de 60% do texto não precisou ser processado de novo, e saíram de 1,4x a 1,7x mais respostas por segundo. Sem cache, a espera pela primeira palavra quase dobrou. A própria NVIDIA diz que os números ilustram o método.
+▸ Agente no PC: em 8/dez, a NVIDIA mostrou o Perplexity Computer, com agentes que rodam na nuvem e também no próprio computador (DGX Spark, PCs RTX Spark e placas RTX), sem custo a mais por uso e com os dados guardados na máquina. Num piloto interno da NVIDIA, foram mais de 2 milhões de sessões. Preço não informado.
+▸ Simular antes: em 10/dez, a NVIDIA mostrou desenvolvedores criando simulações com agentes de IA que programam e o Omniverse. Um brinquedo robótico de parque foi simulado em cerca de 3 dias com uns US$ 20 de GPU alugada na nuvem. São projetos de demonstração.
+
+O recado para quem empreende: ao contratar IA para atendimento, pergunte quantas conversas ela aguenta juntas e qual a espera no pico; deixe as tarefas com dados sensíveis no próprio PC; e, antes de mudar um layout ou processo, considere simular primeiro.
+
+Quantos clientes a sua empresa atende ao mesmo tempo no horário de pico? Conta aqui 👇
+
+#InteligenciaArtificial #IA #NVIDIA #AgentesDeIA #Atendimento #PME #Interas

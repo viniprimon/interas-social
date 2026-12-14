@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Para entender</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'IBM Plex Sans',sans-serif;color:#16181D;background:#F4F1EA}
+</style>
+</helmet>
+<div style="width: 1080px; height: 1350px; box-sizing: border-box; padding: 88px 88px 72px; display: flex; flex-direction: column; gap: 22px; background: #F4F1EA; color: #16181D; font-family: 'IBM Plex Sans', sans-serif">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 24px; letter-spacing: 0.08em; color: #B4501A">PARA ENTENDER</div>
+<h2 style="margin: 0; font-family: 'Fraunces', serif; font-weight: 700; line-height: 1.05; letter-spacing: -0.02em; font-size: 56px">Vazão e espera: as duas medidas da IA.</h2>
+<div style="font-size: 27px; line-height: 1.4; color: #4A4740">O chip de IA não atende uma pessoa por vez: ele junta <b style="color: #16181D">várias conversas</b> no mesmo trabalho. Mais conversas juntas aumentam a <b style="color: #16181D">vazão</b> (respostas entregues por segundo, somando todos), mas cada cliente <b style="color: #16181D">espera um pouco mais</b>. No teste da NVIDIA com um assistente de loja:</div>
+<div style="flex-grow: 1; display: flex; flex-direction: column; justify-content: center"><svg viewBox="0 0 904 440" role="img" aria-label="Esquema com os números do teste da NVIDIA: com 16 conversas ao mesmo tempo, 3,6 respostas por segundo e 0,3 segundo até a primeira palavra; com 64 conversas, 5,4 respostas por segundo e 0,6 segundo até a primeira palavra." style="display: block; width: 100%; height: auto">
+<text x="0" y="28" font-family="IBM Plex Mono" font-weight="500" font-size="21" fill="#B4501A">VAZÃO · respostas por segundo, somando todos</text>
+<text x="0" y="90" font-family="IBM Plex Sans" font-weight="600" font-size="24" fill="#16181D">16 conversas</text>
+<rect x="190" y="64" width="400" height="40" rx="8" fill="#16181D"></rect>
+<text x="606" y="93" font-family="IBM Plex Sans" font-weight="600" font-size="26" fill="#16181D">3,6</text>
+<text x="0" y="150" font-family="IBM Plex Sans" font-weight="600" font-size="24" fill="#16181D">64 conversas</text>
+<rect x="190" y="124" width="600" height="40" rx="8" fill="#E8894F"></rect>
+<text x="806" y="153" font-family="IBM Plex Sans" font-weight="600" font-size="26" fill="#16181D">5,4</text>
+<text x="0" y="238" font-family="IBM Plex Mono" font-weight="500" font-size="21" fill="#B4501A">ESPERA · segundos até a 1ª palavra (mediana)</text>
+<text x="0" y="300" font-family="IBM Plex Sans" font-weight="600" font-size="24" fill="#16181D">16 conversas</text>
+<rect x="190" y="274" width="300" height="40" rx="8" fill="#16181D"></rect>
+<text x="506" y="303" font-family="IBM Plex Sans" font-weight="600" font-size="26" fill="#16181D">0,3</text>
+<text x="0" y="360" font-family="IBM Plex Sans" font-weight="600" font-size="24" fill="#16181D">64 conversas</text>
+<rect x="190" y="334" width="600" height="40" rx="8" fill="#E8894F"></rect>
+<text x="806" y="363" font-family="IBM Plex Sans" font-weight="600" font-size="26" fill="#16181D">0,6</text>
+<text x="452" y="426" text-anchor="middle" font-family="IBM Plex Sans" font-size="23" fill="#4A4740">4x mais conversas: 1,5x mais respostas, e o dobro de espera.</text>
+</svg></div>
+<div style="padding: 26px 36px; background: #16181D; color: #F4F1EA; border-radius: 22px; display: flex; flex-direction: column; gap: 8px">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 22px; color: #E8894F">POR QUE IMPORTA PARA O SEU NEGÓCIO</div>
+<div style="font-size: 28px; line-height: 1.36">A vazão pesa no custo de cada resposta; a espera é o que o cliente sente. O equilíbrio é escolha de negócio.</div>
+</div>
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 20px; line-height: 1.4; color: #6B675F">Fonte: NVIDIA Technical Blog, “Serve More Shoppers at Once” (11/dez/2026), consultado em 14/dez/2026. Teste em 4 GPUs H100.</div>
+<div style="display: flex; justify-content: space-between; align-items: center; font-size: 26px; color: #6B675F; border-top: 1px solid #D9D4C8; padding-top: 28px">
+<img src="logo-azul" alt="Interas — Gestão em Tecnologia, 27 anos" style="height: 64px; width: auto; display: block;">
+<span style="font-family: 'IBM Plex Mono', monospace">2/6</span>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1080,"height":1350}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

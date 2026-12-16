@@ -1,0 +1,18 @@
+A IA agora assiste ao seu vídeo. 🎥👂🤖
+
+Manchetes de IA e robôs humanoides da semana, para quem toca um negócio. Assuntos dos podcasts, checados hoje nas fontes oficiais.
+
+▸ Para entender: IA multimodal é a que entende vários tipos de conteúdo (texto, foto, áudio e vídeo), não só texto. Você mostra o problema em vez de descrever. (Google Cloud e IBM)
+▸ Modelos (11/dez): a OpenAI lançou o GPT-6.3 Astra, que percebe som e movimento direto do arquivo. Está nos planos pagos do ChatGPT. A transcrição pode ter erros, e a própria OpenAI diz que, em alguns testes, o modelo foi além do que o usuário pediu: revise e aprove. (OpenAI)
+▸ WhatsApp (11/dez): o Cade abriu processo administrativo para apurar se a Meta restringiu assistentes de IA concorrentes no WhatsApp. Uma medida preventiva, confirmada pelo Tribunal em 4/mar, suspende a restrição no Brasil. As empresas ainda vão se defender; não há decisão final. (Cade)
+▸ Marketing (8/dez): o Canva lançou a Cora, assistente de IA que monta campanhas inteiras com peças editáveis. Entende português e está também no plano grátis, com liberação gradual. (Canva)
+▸ Humanoides, operação e demonstração (15/dez): o Digit atual já trabalha em clientes como a GXO, de logística. O Digit 5 ainda é protótipo: estreia ao público na CES, de 6 a 9/jan, com venda geral como meta para o fim de 2027. (Agility Robotics)
+▸ Humanoides, promessa (14/dez): o ALLEX-02, da sul-coreana WIRobotics, anda sobre rodas. Encomendas na Coreia em 2027; modelo de produção em 2028. (WIRobotics)
+
+Para quem empreende: mostre a dúvida em vídeo; se usa um assistente de IA de outra empresa no WhatsApp, tenha um plano B; e, em robô, pergunte o que já opera hoje.
+
+Podcasts: CampsCast (14/dez) e IA Produtiva (10 e 15/dez).
+
+Que vídeo da empresa você daria para a IA assistir? Conta aqui 👇
+
+#InteligenciaArtificial #IA #Humanoides #ChatGPT #WhatsApp #Canva #PME #Interas

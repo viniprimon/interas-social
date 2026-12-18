@@ -1,0 +1,16 @@
+A porta que deixa a equipe trabalhar de casa virou alvo. E o manual que ninguém lê pode virar vídeo. 🔐🎬
+
+SEGURANÇA E IA NA PRÁTICA, conferido hoje nas fontes oficiais.
+
+▸ Para entender: VPN é um túnel protegido pela internet entre quem está fora e a rede da empresa. A porta dela fica aberta para a internet, por isso é alvo. (Centro Canadense de Segurança Cibernética e Cisco)
+▸ Alerta (16/dez): falha nota 10 de 10 na VPN dos firewalls Cisco com ASA ou FTD (CVE-2026-131524). Um estranho, sem senha, pode assumir o controle do aparelho. A Cisco sabe de ataques desde novembro. (Cisco)
+▸ O que fazer: não há ajuste provisório, só atualizar. A versão de setembro fecha essa falha, mas não outras 4 da VPN, divulgadas em 16/dez: peça a de dezembro. E procure sinais de invasão.
+▸ Controle da semana: antes do recesso, revise a lista de quem tem acesso remoto. Corte quem saiu, ponha prazo nas contas temporárias e ligue a segunda etapa. (NCSC e Centro Canadense)
+▸ IA na prática (17/dez): o Google Vids agora deixa escolher tipo, duração e estilo do vídeo feito a partir de um documento ou PDF. Português está na lista de idiomas. Está nos planos Business, Enterprise e Google AI, com liberação gradual. (Google)
+▸ O caso: o passo a passo de uma tarefa vira um vídeo de 2 a 3 minutos para treinar quem chega. A IA monta o roteiro, as cenas e a narração; revisar e tirar dúvidas continua com gente. Tire senhas e dados de clientes do documento antes.
+
+O recado: pergunte hoje se o firewall é Cisco e está atualizado, revise quem entra de fora e teste um vídeo com quem nunca fez a tarefa.
+
+Qual tarefa você mais explica de novo para quem chega na empresa? Conta aqui 👇
+
+#InteligenciaArtificial #IA #Ciberseguranca #VPN #GoogleVids #PME #Interas

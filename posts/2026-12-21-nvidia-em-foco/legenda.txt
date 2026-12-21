@@ -1,0 +1,14 @@
+Nem toda tarefa de IA precisa escrever um texto.
+
+NVIDIA EM FOCO: o que a NVIDIA lançou de 15 a 17 de dezembro e o que muda para uma empresa comum. Tudo checado hoje nas fontes oficiais.
+
+▸ Para entender: muito do trabalho de um agente de IA são pequenas escolhas (qual ferramenta usar, se a mensagem é segura). O modelo de chat responde escrevendo, e cada palavra ocupa o chip. O modelo de decisão devolve a certeza de cada opção, sem escrever texto: menos tempo de chip, menos custo.
+▸ IA que decide (15/dez): saiu o Nemotron 3.5 Decision, modelo aberto de 8 bilhões de parâmetros, com uso comercial permitido, feito para escolher caminho e ferramenta e checar segurança. A NVIDIA informa 18 milésimos de segundo por decisão (mediana) numa única placa. Ele não substitui ferramentas próprias de segurança. (NVIDIA Technical Blog e Hugging Face)
+▸ Dicionário do negócio (17/dez): com a definição errada, o agente faz uma consulta correta que responde outra pergunta. O Auto-Ontology, de código aberto, rascunha a partir do banco de dados um dicionário dos termos da empresa, revisado por um especialista. (NVIDIA Technical Blog)
+▸ Habilidade com lacre (16/dez): uma skill ensina uma tarefa ao agente e muda o que ele executa. A NVIDIA passou a publicar habilidades com assinatura digital verificável e abriu o SkillEvaluator, que testa qualidade, segurança e desempenho. (NVIDIA Technical Blog)
+
+Para quem empreende: liste as escolhas repetitivas do dia, escreva o dicionário da empresa e só instale habilidades de agente de fonte conhecida.
+
+Qual termo da sua empresa cada setor entende de um jeito? Conta aqui.
+
+#InteligenciaArtificial #IA #NVIDIA #AgentesDeIA #PME #Tecnologia #Interas

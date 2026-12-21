@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Para entender</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'IBM Plex Sans',sans-serif;color:#16181D;background:#F4F1EA}
+</style>
+</helmet>
+<div style="width: 1080px; height: 1350px; box-sizing: border-box; padding: 88px 88px 72px; display: flex; flex-direction: column; gap: 22px; background: #F4F1EA; color: #16181D; font-family: 'IBM Plex Sans', sans-serif">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 24px; letter-spacing: 0.08em; color: #B4501A">PARA ENTENDER</div>
+<h2 style="margin: 0; font-family: 'Fraunces', serif; font-weight: 700; line-height: 1.05; letter-spacing: -0.02em; font-size: 56px">Escrever ou escolher: dois jeitos de usar o chip.</h2>
+<div style="font-size: 27px; line-height: 1.4; color: #4A4740">Muito do trabalho de um agente de IA são <b style="color: #16181D">pequenas escolhas</b>: qual ferramenta usar, se a mensagem é segura. O modelo de chat responde escrevendo, e cada palavra ocupa o chip. O <b style="color: #16181D">modelo de decisão</b> devolve <b style="color: #16181D">a certeza de cada opção</b>, sem escrever texto.</div>
+<div style="flex-grow: 1; display: flex; flex-direction: column; justify-content: center"><svg viewBox="0 0 904 470" role="img" aria-label="Esquema comparando dois jeitos de a IA tratar o mesmo pedido. Em cima, a IA que escreve: monta um parágrafo palavra por palavra e o sistema ainda precisa achar o sim ou não no meio do texto. Embaixo, a IA que escolhe: lê o pedido uma vez e devolve uma porcentagem de certeza para cada opção, sem escrever texto." style="display: block; width: 100%; height: auto">
+<text x="0" y="26" font-family="IBM Plex Mono" font-weight="500" font-size="21" fill="#B4501A">PEDIDO: "ESTA MENSAGEM É RECLAMAÇÃO, DÚVIDA OU ELOGIO?"</text>
+<text x="0" y="84" font-family="IBM Plex Sans" font-weight="600" font-size="26" fill="#16181D">IA que escreve</text>
+<rect x="230" y="56" width="674" height="104" rx="14" fill="#FFFFFF" stroke="#D9D4C8" stroke-width="3"></rect>
+<rect x="252" y="76" width="90" height="22" rx="6" fill="#16181D"></rect>
+<rect x="350" y="76" width="70" height="22" rx="6" fill="#16181D"></rect>
+<rect x="428" y="76" width="120" height="22" rx="6" fill="#16181D"></rect>
+<rect x="556" y="76" width="60" height="22" rx="6" fill="#16181D"></rect>
+<rect x="624" y="76" width="100" height="22" rx="6" fill="#16181D"></rect>
+<rect x="732" y="76" width="80" height="22" rx="6" fill="#16181D"></rect>
+<rect x="252" y="112" width="110" height="22" rx="6" fill="#16181D"></rect>
+<rect x="370" y="112" width="80" height="22" rx="6" fill="#16181D"></rect>
+<rect x="458" y="112" width="130" height="22" rx="6" fill="#16181D"></rect>
+<text x="600" y="131" font-family="IBM Plex Sans" font-size="22" fill="#4A4740">... palavra por palavra</text>
+<text x="230" y="196" font-family="IBM Plex Sans" font-size="23" fill="#4A4740">E o sistema ainda tem de achar a resposta no meio do texto.</text>
+<line x1="0" y1="232" x2="904" y2="232" stroke="#D9D4C8" stroke-width="2"></line>
+<text x="0" y="290" font-family="IBM Plex Sans" font-weight="600" font-size="26" fill="#16181D">IA que escolhe</text>
+<text x="230" y="290" font-family="IBM Plex Sans" font-size="24" fill="#16181D">Reclamação</text>
+<rect x="400" y="268" width="400" height="30" rx="8" fill="#E8894F"></rect>
+<text x="816" y="292" font-family="IBM Plex Sans" font-weight="600" font-size="24" fill="#16181D">80%</text>
+<text x="230" y="342" font-family="IBM Plex Sans" font-size="24" fill="#16181D">Dúvida</text>
+<rect x="400" y="320" width="75" height="30" rx="8" fill="#16181D"></rect>
+<text x="491" y="344" font-family="IBM Plex Sans" font-weight="600" font-size="24" fill="#16181D">15%</text>
+<text x="230" y="394" font-family="IBM Plex Sans" font-size="24" fill="#16181D">Elogio</text>
+<rect x="400" y="372" width="25" height="30" rx="8" fill="#16181D"></rect>
+<text x="441" y="396" font-family="IBM Plex Sans" font-weight="600" font-size="24" fill="#16181D">5%</text>
+<text x="452" y="456" text-anchor="middle" font-family="IBM Plex Sans" font-size="23" fill="#4A4740">Lê uma vez e dá a certeza de cada opção. Porcentagens ilustrativas.</text>
+</svg></div>
+<div style="padding: 26px 36px; background: #16181D; color: #F4F1EA; border-radius: 22px; display: flex; flex-direction: column; gap: 8px">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 22px; color: #E8894F">POR QUE IMPORTA PARA O SEU NEGÓCIO</div>
+<div style="font-size: 28px; line-height: 1.36">Menos texto é menos tempo de chip, o que pesa no custo. E a nota de certeza ajuda a saber quando chamar uma pessoa.</div>
+</div>
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 20px; line-height: 1.4; color: #6B675F">Fonte: NVIDIA Technical Blog, “NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents” (15/dez/2026), consultado em 21/dez/2026.</div>
+<div style="display: flex; justify-content: space-between; align-items: center; font-size: 26px; color: #6B675F; border-top: 1px solid #D9D4C8; padding-top: 28px">
+<img src="logo-azul" alt="Interas — Gestão em Tecnologia, 27 anos" style="height: 64px; width: auto; display: block;">
+<span style="font-family: 'IBM Plex Mono', monospace">2/6</span>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1080,"height":1350}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

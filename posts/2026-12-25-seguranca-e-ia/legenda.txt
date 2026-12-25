@@ -1,0 +1,16 @@
+O celular confere quem é quem antes de abrir um site. E a IA agora aprende o jeito da sua marca. 🔐📣
+
+SEGURANÇA E IA NA PRÁTICA, conferido hoje nas fontes oficiais.
+
+▸ Para entender: certificado digital é uma identidade digital, emitida e assinada por uma Autoridade Certificadora. O e-CNPJ é um deles, e os sites usam a mesma ideia para provar quem são. (ITI)
+▸ Alerta (21/dez): a Apple lançou o iOS 27.3.1 com 3 correções. Uma falha no backup do aparelho pode ter sido usada num ataque contra pessoas específicas (CVE-2026-145459). Outra, na conferência de certificados, deixava alguém na mesma rede interceptar o tráfego. (Apple)
+▸ O que fazer: atualizar iPhone, iPad e Mac. Aparelhos mais antigos também receberam correção, como o iOS 18.7.13 para iPhone XS e XR. Caminho: Ajustes > Geral > Atualização de Software.
+▸ Controle da semana: uma lista dos aparelhos da equipe, com quem usa e a versão. Atualização automática ligada, e o que não recebe mais correção sai de uso. (CERT.br)
+▸ IA na prática (18/dez): a OpenAI lançou o ChatGPT for Marketing, um plugin com pesquisa de mercado, briefing, e-mails e anúncios. Em liberação para os planos Plus, Pro, Business, Enterprise e Edu. (OpenAI)
+▸ O caso: transformar o site e as campanhas que deram certo num guia da marca, para que cada e-mail e anúncio saia no mesmo tom. A IA rascunha; a oferta, a verdade sobre o produto e o que vai ao ar continuam com gente. Não suba lista de clientes.
+
+O recado: atualize hoje os aparelhos Apple da empresa, monte a lista dos aparelhos na volta do recesso e teste o guia da marca numa peça pequena em janeiro.
+
+Na sua empresa, quem cuida de deixar os celulares da equipe atualizados? Conta aqui 👇
+
+#InteligenciaArtificial #IA #Ciberseguranca #iPhone #ChatGPT #Marketing #PME #Interas
